@@ -1,5 +1,5 @@
-FROM google/cloud-sdk:502.0.0-alpine
-ENV TF_VERSION=1.10.0
+FROM google/cloud-sdk:529.0.0-alpine
+ENV TF_VERSION=1.12.2
 
 # Installation de Python 3 et pip
 RUN apk add --no-cache python3 py3-pip
